@@ -1,7 +1,7 @@
 1. Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
 
 2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #682, BepInEx Unity (Mono) for Windows (x64) games.
-  * If you are just updating the mod, skip to step 5.
+    * If you are just updating the mod, skip to step 5.
 
 3. Extract the contents of the BepInEx zip into your "VSxxRx PCFULL" folder. It will look like this:
 
