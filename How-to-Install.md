@@ -1,1 +1,15 @@
-WIP
+* Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
+
+* Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #682, BepInEx Unity (Mono) for Windows (x64) games.
+
+* Extract the contents of the BepInEx zip into your "VSxxRx PCFULL" folder. It will look like this:
+
+![Screenshot 2023-12-31 214803](https://github.com/Feen801/VSVRMod2/assets/130795536/2caba109-9d83-43d8-95df-8b75711a6a0f)
+
+* From the VSVR2 zip, drag the "Virtual Succubus_Data" folder into your "VSxxRx PCFULL" folder, like this:
+
+![Untitled](https://github.com/Feen801/VSVRMod2/assets/130795536/f044eaeb-7df1-4e56-82d3-2d93f9e94af3)
+
+* Put the VRVRMod2.dll file into "VSxxRx PCFULL\BepInEx\plugins"
+
+* Run the game, it should start SteamVR.
