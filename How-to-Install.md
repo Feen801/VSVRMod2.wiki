@@ -1,4 +1,4 @@
-**If you are just updating the mod, instead of installing in on a fresh copy of the game, skip to step 5.**
+**If you are just updating the mod, instead of installing for a fresh copy of the game, skip to step 5.**
 
 1. Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
 
