@@ -12,4 +12,4 @@
 
 * Put the VRVRMod2.dll file into "VSxxRx PCFULL\BepInEx\plugins"
 
-* Run the game, it should start SteamVR.
+* Run the game, it should start SteamVR. It will start outputting to VR once a session is started.
