@@ -8,3 +8,6 @@ Several reasons:
 * The only way to interact with many features would be to take the phone out of the headset.
   * A bluetooth controller/keyboard could be used, but this adds to complexity.
 * The phone VR experience isn't very good anyway.
+
+### Can you add passthrough?
+I don't have a headset that works with passthrough, so I won't be able to test it. However, I've been told that there are apps that can key out colors from a VR game, and replace them with the passthrough camera (or maybe any other environment. I'll likely implement a greenscreen mode soon.
