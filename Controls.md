@@ -10,6 +10,7 @@
 
 ### VR Controllers (0.43R3-pre2+)
 Check https://docs.unity3d.com/Manual/xr_input.html for device specific controller mappings.
+* **Keyboard: Period Key to check for controllers. Ensure your controllers are detected by SteamVR, then use this.**
 * (primary2DAxisClick) Open radial menu, increase radial menu level, close radial menu
 * (primary2DAxis) Point towards direction of radial menu option
 * (trigger) Press highlighted radial menu button
