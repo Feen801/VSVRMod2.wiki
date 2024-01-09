@@ -1,6 +1,6 @@
 ### Keyboard
 * Comma Key to reset/center the VR camera position.
-* Period Key to 
+* Period Key to check for controllers. Ensure your controllers are detected by SteamVR, then use this.
 * Slash Key to toggle VR. Useful to click things in the UI.
 * Quote Key to change controller debug level (you don't need to use this one)
 
