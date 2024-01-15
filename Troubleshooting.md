@@ -10,4 +10,7 @@ Common issues with solutions will be placed here.
   * On Oculus devices, you *might* need to be wearing the headset for controllers to be found.
 * The radial menu is disabled during the session intro, it will not work until afterwards.
 
+### I'm floating way above her
+* Press the "Reset/Center Camera" button
+
 ### If your issue isn't listed here, you can ping or DM me on Discord and I will try to help.
