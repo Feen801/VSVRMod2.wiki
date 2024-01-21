@@ -4,8 +4,7 @@ Common issues with solutions will be placed here.
 * Try restarting your PC.
 
 ### Controllers don't work
-* Press the "Check for Controllers" button. The "Check for Controllers" button only works *during* a session, it will not do anything in the main menu.
-* Check for lines like these being printed to the console, either right at startup or after the "Check for Controllers" button is pressed. If you can only see head tracking, the controllers are not being found.
+* Press the "Check for Controllers" button. This will print any active VR devices to the console.
 ![image](https://github.com/Feen801/VSVRMod2/assets/130795536/fda5ec87-8e20-4b9a-ba25-c678e482c0ec)
   * On Oculus devices, you *might* need to be wearing the headset for controllers to be found.
 * The radial menu is disabled during the session intro, it will not work until afterwards.
