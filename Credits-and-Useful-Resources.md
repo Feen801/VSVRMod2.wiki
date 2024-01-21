@@ -7,3 +7,5 @@ However, the SteamVR plugin does not work past Unity 2021, so the initialization
 The Flat2VR community http://flat2vr.com also has lots of information about modding games into VR
 
 Nod/Headshake detection is from https://github.com/korinVR/VRGestureRecognizer
+
+Keyboard Shortcut Map Maker: https://archie-adams.github.io/keyboard-shortcut-map-maker/
