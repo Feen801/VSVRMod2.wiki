@@ -37,5 +37,5 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 * (primary2DAxisClick) Toggle between using (primary2DAxis) to select tribute option or modify slider tribute value
   * (primary2DAxis) Move vertically to highlight a tribute option or cancel
     * (trigger) Selected highlighted option
-  * (primary2DAxis) Move left to decrease count, right to increase count
+  * (primary2DAxis) Move left to decrease slider, right to increase slider
 
