@@ -14,6 +14,8 @@
 
 ## VR Controllers
 Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific controller mappings.
+### Camera
+* (gripButton) Hold both grip buttons to recenter the camera.
 ### Basic choices
 * (primary2DAxis) Point left or right to select button
 * (trigger) Press selected button
@@ -39,3 +41,6 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
     * (trigger) Selected highlighted option
   * (primary2DAxis) Move left to decrease slider, right to increase slider
 
+## Previous version controls
+[0.43R3-pre1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/6818bd1dbc46311c33ce8a59132ff6194702512f)\
+[0.43R3-pre2 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/c37c62f180149b38263e9552e52a73559161cacb)
