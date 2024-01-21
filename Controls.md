@@ -10,7 +10,7 @@
 ## Gestures
 * Nod to press the button on the left
 * Shake your head to press the button on the right
-* **These can be disabled in the config**
+* **These can be disabled in the [config](https://github.com/Feen801/VSVRMod2/wiki/Config)**
 
 ## VR Controllers
 Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific controller mappings.
