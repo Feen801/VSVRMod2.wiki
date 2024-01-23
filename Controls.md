@@ -67,4 +67,5 @@ Tribute Slider Mode
 
 ## Previous version controls
 [0.43R3-pre1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/6818bd1dbc46311c33ce8a59132ff6194702512f)\
-[0.43R3-pre2 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/c37c62f180149b38263e9552e52a73559161cacb)
+[0.43R3-pre2 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/c37c62f180149b38263e9552e52a73559161cacb)\
+[0.43R3-r1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/aee1eb408b1d84525bb57341754bf8d508c8964c)
