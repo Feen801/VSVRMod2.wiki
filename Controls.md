@@ -12,34 +12,58 @@
 * Shake your head to press the button on the right
 * **These can be disabled in the [config](https://github.com/Feen801/VSVRMod2/wiki/Config)**
 
-## VR Controllers
-Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific controller mappings.
+## Controllers
+Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific VR controller mappings\
+Use https://hardwaretester.com/gamepad to see what your gamepad buttons map to
 ### Camera
-* (gripButton) Hold both grip buttons to recenter the camera.
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| Both (gripButton)s | None | Recenter the camera |
+| Hold any (gripButton) | B2 | Bring UI closer |
 ### Basic choices
-* (primary2DAxis) Point left or right to select button
-* (trigger) Press selected button
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Point left or right to select a button |
+| (trigger) | B0 | Press selected button |
 ### Urges (Give In) and Opportunities
-* (primaryButton or secondaryButton) Press button
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primaryButton or secondaryButton) | B3 | Press button |
 ### Radial menu
-* (primary2DAxisClick) Open radial menu, increase radial menu level, close radial menu
-* (primary2DAxis) Point towards direction of radial menu option
-* (trigger) Press highlighted radial menu button
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxisClick) | B1 | Change radial menu level |
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Select radial menu option |
+| (trigger) | B0 | Select radial menu option |
 ### Safeword menu
-* (primary2DAxis) Point left, right, or center to select button
-* (trigger) Press selected button
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Select button |
+| (trigger) | B0 | Press selected button |
 ### Choice (Outfit, honesty, etc.)
-* (primary2DAxis) Angle towards option
-* (trigger) Selected highlighted option
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Highlight option |
+| (trigger) | B0 | Selected highlighted option |
 * Confirm with "Basic choices" controls
 ### Count Input
-* (primary2DAxis) Move left to decrease count, right to increase count
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Move left to decrease count, right to increase count |
 * Confirm with "Basic choices" controls
 ### Tribute
-* (primary2DAxisClick) Toggle between using (primary2DAxis) to select tribute option or modify slider tribute value
-  * (primary2DAxis) Move vertically to highlight a tribute option or cancel
-    * (trigger) Selected highlighted option
-  * (primary2DAxis) Move left to decrease slider, right to increase slider
+Tribute Button Mode
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Move vertically to highlight a tribute option or cancel |
+| (trigger) | B0 | Selected highlighted tribute option |
+| (primary2DAxisClick) | B1 | Switch to Tribute Slider Mode |
+
+Tribute Slider Mode
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (primary2DAxis) | AXIS 0 and AXIS 1 | Move left to decrease count, right to increase count |
+| (primary2DAxisClick) | B1 | Switch to Tribute Button Mode |
 
 ## Previous version controls
 [0.43R3-pre1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/6818bd1dbc46311c33ce8a59132ff6194702512f)\
