@@ -20,7 +20,6 @@ Use https://hardwaretester.com/gamepad to see what your gamepad buttons map to
 | VR Controllers | Gamepad | Action |
 |----------------|---------|--------|
 | Both (gripButton)s | None | Recenter the camera |
-| Hold any (gripButton) | B2 | Bring UI closer |
 ### Basic choices
 | VR Controllers | Gamepad | Action |
 |----------------|---------|--------|
@@ -70,6 +69,10 @@ Tribute Slider Mode
 |----------------|---------|--------|
 | (primary2DAxis) | AXIS 0 and AXIS 1 | Move left to decrease count, right to increase count |
 | (primary2DAxisClick) | B1 | Switch to Tribute Button Mode |
+### Greenscreen
+| VR Controllers | Gamepad | Action |
+|----------------|---------|--------|
+| (gripButton) | None | Toggle UI Greenscreen |
 
 ## Previous version controls
 [0.43R3-pre1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/6818bd1dbc46311c33ce8a59132ff6194702512f)\
