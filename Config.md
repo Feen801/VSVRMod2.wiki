@@ -8,7 +8,40 @@ Use Head Movement - Enable or disable the ability to press buttons by nodding or
 Setting type: Boolean (true or false)\
 Default value: true
 
+Automatic Screen Swap - Automatically swap the game output to your monitor when your headset is removed. Only works on Oculus and WMR headsets.\
+Setting type: Boolean (true or false)\
+Default value: true
+
 ### Camera
 VR Camera Scale - Scale of the VR camera. A value of 0.5 would make the camera half size, making everything else appear twice as large.\
 Setting type: Float (Any number above 0)\
 Default value: 1
+
+Fix Camera Height - Makes the VR camera respect the actual distance from your head to the floor, instead of being scene dependent. Not recommended.\
+Setting type: Boolean (true or false)\
+Default value: false
+
+Fix Camera Rotation- Makes the VR camera respect the actual rotation of your head, instead of being scene dependent. Not recommended.\
+Setting type: Boolean (true or false)\
+Default value: false
+
+### UI
+UI Distance - How far away the UI appears from your face in meters.\
+Setting type: Float (Any number above 0)\
+Default value: 0.5
+
+### Greenscreen
+Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:FF B:00 A:FF for full opacity green.\
+Setting type: Color (RRGGBBAA hex code)\
+Default value: 00FF00FF
+
+Use Greenscreen Background - If true, the session background will be set to the greenscreen color background.\
+**<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background.**\
+If you enable this setting, you should probably also enable "Fix Camera Height" and "Fix Camera Angle" in this config.\
+I don't really recommend using full passthrough, as many poses will look very strange.\
+Setting type: Boolean (true or false)\
+Default value: false
+
+UI Greenscreen - Enables a toggleable greenscreen that covers everything except the UI, making it possible to find things without removing your headset.\
+Setting type: Boolean (true or false)\
+Default value: false
