@@ -40,7 +40,7 @@ Setting type: Color (RRGGBBAA hex code)\
 Default value: 00FF00FF
 
 Use Greenscreen Background - If true, the session background will be set to the greenscreen color background.\
-**<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background.**\
+**<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background. You should probably turn off particles too.**\
 If you enable this setting, you should probably also enable "Fix Camera Height" and "Fix Camera Angle" in this config.\
 I don't really recommend using full passthrough, as many poses will look very strange.\
 Setting type: Boolean (true or false)\
