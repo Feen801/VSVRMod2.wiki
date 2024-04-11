@@ -14,7 +14,7 @@
 * **These can be disabled in the [config](https://github.com/Feen801/VSVRMod2/wiki/Config)**
 
 ## Controllers
-Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific VR controller mappings\
+Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific VR controller mappings
 
 ### Menu Menu
 | VR Controllers | Action |
