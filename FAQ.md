@@ -11,4 +11,4 @@ Several reasons:
 * The phone VR experience isn't very good anyway.
 
 ### Can you add passthrough?
-I don't have a headset that works with passthrough, so I won't be able to test it. However, I've been told that there are apps that can key out colors from a VR game, and replace them with the passthrough camera. I'll likely implement a greenscreen mode soon.
+~I don't have a headset that works with passthrough, so I won't be able to test it. However, I've been told that there are apps that can key out colors from a VR game, and replace them with the passthrough camera. I'll likely implement a greenscreen mode soon.~ It's here now, see the config.
