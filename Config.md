@@ -30,6 +30,10 @@ UI Distance - How far away the UI appears from your face in meters.\
 Setting type: Float (Any number above 0)\
 Default value: 0.5
 
+Task Gradient - Enable or disable the semitransparent gradient behind the task text\
+Setting type: Boolean (true or false)\
+Default value: true
+
 ### Greenscreen
 Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:FF B:00 A:FF for full opacity green.\
 Setting type: Color (RRGGBBAA hex code)\
