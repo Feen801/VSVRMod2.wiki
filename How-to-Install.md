@@ -3,7 +3,7 @@
 1. Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
    * Other runtimes may work, but I can't guarantee reliability. Oculus, for instance, does not allow in-game buttons to be clicked unless the headset is being worn.
  
-2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #682, BepInEx Unity (Mono) for Windows (x64) games.
+2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #688, BepInEx Unity (Mono) for Windows (x64) games.
 
 3. Extract the contents of the BepInEx zip into your "VSxxRx PCFULL" folder. It will look like this:
 
