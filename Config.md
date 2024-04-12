@@ -35,9 +35,9 @@ Setting type: Boolean (true or false)\
 Default value: true
 
 ### Greenscreen
-Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:FF B:00 A:FF for full opacity green.\
+Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:00 B:FF A:FF for full opacity blue.\
 Setting type: Color (RRGGBBAA hex code)\
-Default value: 00FF00FF
+Default value: 0000FFFF
 
 Use Greenscreen Background - If true, the session background will be set to the greenscreen color background.\
 **<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background. You should probably turn off particles too.**\
