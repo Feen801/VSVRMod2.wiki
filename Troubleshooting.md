@@ -1,7 +1,9 @@
 Common issues with solutions will be placed here.
 
-### Stuttering camera movement
+### Stuttering/Delayed camera movement
 * Try restarting your PC.
+* Switch your OpenXR runtime to the one that best matches your headset. For Oculus, in the Oculus app, go to Settings -> General -> OpenXR Runtime -> Set Meta Quest Link as the active OpenXR runtime.
+ * I recommended SteamVR in the setup guide. This is because Oculus will not allow you to interact with the main menu without wearing your headset, even though it won't display in the headset. You can get around this by putting a finger over the sensor in the top of the headset.
 
 ### Controllers don't work
 * Press the "Check for Controllers" button. This will print any active VR devices to the console.
