@@ -17,4 +17,10 @@ Common issues with solutions will be placed here.
 ### Doing a second session doesn't work properly
 * Restart the game after each session
 
+### How do I uninstall the mod?
+* If you just want to play without VR, use the "Virtual Succubus NO VR" shortcut.
+* If you want to stop it from launching VR entirely, delete the mod file at "VSxxRx PCFULL\BepInEx\plugins\VSVRMod2.dll"
+* If you want to also remove BepInEx, the mod loader, deleting "VSxxRx PCFULL\winhttp.dll" will stop it from loading.
+  * The other BepInEx files are "VSxxRx PCFULL\.doorstop_version", "VSxxRx PCFULL\changelog.txt", "VSxxRx PCFULL\doorstop_config.ini", and "VSxxRx PCFULL\BepInEx". You can delete those as well.
+
 ### If your issue isn't listed here, you can ping or DM me on Discord and I will try to help.
