@@ -23,7 +23,7 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 ### Camera
 | VR Controllers | Action |
 |----------------|--------|
-| Both (gripButton)s | Recenter the camera |
+| Both (gripButton)s simultaneously | Recenter the camera |
 ### Basic choices
 | VR Controllers | Action |
 |----------------|--------|
