@@ -8,7 +8,7 @@ Use Head Movement - Enable or disable the ability to press buttons by nodding or
 Setting type: Boolean (true or false)\
 Default value: true
 
-Automatic Screen Swap - Automatically swap the game output to your monitor when your headset is removed. Only works on Oculus and WMR headsets.\
+Automatic Screen Swap - Automatically swap the game output to your monitor when your headset is removed. Only works on Oculus and WMR headsets, but not when using Oculus/Meta as your default runtime.\
 Setting type: Boolean (true or false)\
 Default value: true
 
