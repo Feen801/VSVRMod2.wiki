@@ -1,7 +1,7 @@
 # If you are just updating the mod, instead of installing for a fresh copy of the game, you can skip to step 4.
 
 1. Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
-   * Other runtimes may work, but I can't guarantee reliability. Oculus, for instance, does not allow in-game buttons to be clicked unless the headset is being worn.
+   * If you are using a Oculus/Meta headset, you may experience stuttering with SteamVR. Check the [troubleshooting page](https://github.com/Feen801/VSVRMod2/wiki/Troubleshooting).
  
 2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #688, BepInEx Unity (Mono) for Windows (x64) games.
 
