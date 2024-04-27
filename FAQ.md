@@ -22,4 +22,5 @@ This mod is only meant for people who are satisfied with a bare minimum implemen
 * Probably a bunch of other design and technical challenges I'm not thinking of.
 * The VR userbase is small, and even a fraction of the stuff I listed would take > 2 months. 
 * Why not just do the bare minimum then? Because taking just two or three weeks to implement the mod but slightly improved will appeal to even fewer people, and has the opportunity cost of not working on other features for that time.
+* Adding any VR implementation means that later features will have to be considered and tested for VR, slowing development.
 * This mod exists. People who really want the bare minimum VR experience can have it already.
