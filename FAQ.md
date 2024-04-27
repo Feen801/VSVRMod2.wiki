@@ -21,5 +21,5 @@ This mod is only meant for people who are satisfied with a bare minimum implemen
 * Taking of the headset to find items is an annoyance. Passthrough can somewhat fix this but good AR is difficult, especially since the game wasn't designed for it.
 * Probably a bunch of other design and technical challenges I'm not thinking of.
 * The VR userbase is small, and even a fraction of the stuff I listed would take > 2 months. 
-* Why not just do the bare minimum then? Taking just two or three weeks to implement the mod but slightly improved will appeal to even fewer people, and has the opportunity cost of not working on other features for that time.
+* Why not just do the bare minimum then? Because taking just two or three weeks to implement the mod but slightly improved will appeal to even fewer people, and has the opportunity cost of not working on other features for that time.
 * This mod exists. People who really want the bare minimum VR experience can have it already.
