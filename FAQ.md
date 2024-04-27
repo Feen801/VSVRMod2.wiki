@@ -6,8 +6,6 @@ Several reasons:
 * I don't have an Android device, and one good enough to run the game in VR would likely be expensive.
   * An emulator *could* work, but that comes with its own issues and there's still everything else.
 * I would have to learn a separate modding tool and make a separate mod, effectively doubling my work.
-* The only way to interact with many features would be to take the phone out of the headset.
-  * A bluetooth controller/keyboard could be used, but this adds to complexity.
 * The phone VR experience isn't very good anyway.
 
 ### Can you add passthrough?
