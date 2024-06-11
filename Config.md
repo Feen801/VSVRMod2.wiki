@@ -53,7 +53,7 @@ Use Greenscreen Background - If true, the session background will be set to the 
 **<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background. You should probably turn off particles too.**\
 If you enable this setting, you should probably also enable "Fix Camera Height" and "Fix Camera Angle" in this config.\
 Other apps, like [Virtual Desktop](https://www.vrdesktop.net/), can key out a greenscreen for passthrough.\
-I don't really recommend using full passthrough, as many poses will look very strange.\
+I don't really recommend using background passthrough, as many poses will look very strange.\
 Setting type: Boolean (true or false)\
 Default value: false
 
