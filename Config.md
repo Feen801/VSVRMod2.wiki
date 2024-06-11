@@ -34,6 +34,16 @@ Task Gradient - Enable or disable the semitransparent gradient behind the task t
 Setting type: Boolean (true or false)\
 Default value: true
 
+UI Scale - Scale the overall size of the UI up or down.\
+Lowering this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.\
+Setting type: Float (Any number above 0)\
+Default value: 1
+
+UI Height Offset - Vertically moves the UI. 10 units corresponds to roughly 1 degree up in VR.\
+Changing this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.\
+Setting type: Float (Any number)\
+Default value: 0
+
 ### Greenscreen
 Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:00 B:FF A:FF for full opacity blue.\
 Setting type: Color (RRGGBBAA hex code)\
