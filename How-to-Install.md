@@ -5,6 +5,8 @@
  
 2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #691, BepInEx Unity (Mono) for Windows (x64) games.
 
+![Screenshot 2024-06-10 233401](https://github.com/Feen801/VSVRMod2/assets/130795536/46a3269a-854a-49fe-a1c9-1e725078e084)
+
 3. Extract the contents of the BepInEx zip into your "VSxxRx PCFULL" folder. It will look like this:
 
 ![Screenshot 2023-12-31 214803](https://github.com/Feen801/VSVRMod2/assets/130795536/2caba109-9d83-43d8-95df-8b75711a6a0f)
