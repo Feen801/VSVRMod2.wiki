@@ -3,7 +3,7 @@
 1. Ensure that you have SteamVR and that it is set as your default OpenXR runtime.
    * If you are using a Oculus/Meta headset, you may experience stuttering with SteamVR. Check the [troubleshooting page](https://github.com/Feen801/VSVRMod2/wiki/Troubleshooting).
  
-2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #688, BepInEx Unity (Mono) for Windows (x64) games.
+2. Download [BepInEx](https://builds.bepinex.dev/projects/bepinex_be), a Unity mod loader. I used #691, BepInEx Unity (Mono) for Windows (x64) games.
 
 3. Extract the contents of the BepInEx zip into your "VSxxRx PCFULL" folder. It will look like this:
 
