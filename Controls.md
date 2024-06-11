@@ -19,7 +19,7 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 ### Menu Menu
 | VR Controllers | Action |
 |----------------|--------|
-| (primaryButton) | Press "Begin Session" |
+| (primaryButton) | Press "Summon [Succubus Name]" |
 ### Camera
 | VR Controllers | Action |
 |----------------|--------|
