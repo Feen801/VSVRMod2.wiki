@@ -8,7 +8,7 @@ Common issues with solutions will be placed here.
 ### VR doesn't start
 * The main menu does not output to VR, try starting a session.
 * Check that the mod file is located at "VSxxRx PCFULL\BepInEx\plugins\VSVRMod2.dll"
-* There should be a second window with debug output that launches when you run the game. If not, BepInEx is installed wrong, or you have the wrong version. Check that you have the exact version of BepInEx stated in the installation guide: <ins>**#688**</ins>, BepInEx Unity <ins>**(Mono)**</ins> for <ins>**Windows (x64)**</ins> games.
+* There should be a second window with debug output that launches when you run the game. If not, BepInEx is installed wrong, or you have the wrong version. Check that you have the exact version of BepInEx stated in the installation guide.
    * <details closed>
       <summary>Expected Contents of "VSxxRx PCFULL" with BepInEx installed (CLICK TO EXPAND)</summary>
       BepInEx<br/>
