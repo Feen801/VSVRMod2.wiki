@@ -87,6 +87,6 @@ Common issues with solutions will be placed here.
 * If you want to stop it from launching VR entirely, delete the mod file at "VSxxRx PCFULL\BepInEx\plugins\VSVRMod2.dll"
   * There will still be some left over Unity plugins in Virtual Succubus_Data that the mod required to run. Deleting all of these would be a hassle, and they won't do anything if the mod isn't present. If you really want them removed its easiest to install a fresh copy of the game. You won't lose save data, that is stored elsewhere.
 * If you want to also remove BepInEx, the mod loader, deleting "VSxxRx PCFULL\winhttp.dll" will stop it from loading.
-  * The other BepInEx files are "VSxxRx PCFULL\.doorstop_version", "VSxxRx PCFULL\changelog.txt", "VSxxRx PCFULL\doorstop_config.ini", and the folder "VSxxRx PCFULL\BepInEx". You can delete those as well.
+  * The other BepInEx files are "VSxxRx PCFULL\\.doorstop_version", "VSxxRx PCFULL\changelog.txt", "VSxxRx PCFULL\doorstop_config.ini", and the folder "VSxxRx PCFULL\BepInEx". You can delete those as well.
 
 ### If your issue isn't listed here, you can ping or DM me on Discord and I will try to help.
