@@ -24,6 +24,7 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 | VR Controllers | Action |
 |----------------|--------|
 | Both (gripButton)s simultaneously | Recenter the camera |
+| Hold one (gripButton) and use a (primary2DAxis) | Move camera forwards or backwards |
 ### Basic choices
 | VR Controllers | Action |
 |----------------|--------|
@@ -87,7 +88,7 @@ Tribute Slider Mode
 ### Greenscreen
 | VR Controllers | Action |
 |----------------|--------|
-| (gripButton) | Toggle UI Greenscreen |
+| One (gripButton) quickly | Toggle UI Greenscreen |
 
 ## Previous version controls
 [0.43R3-pre1 controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/6818bd1dbc46311c33ce8a59132ff6194702512f)\
