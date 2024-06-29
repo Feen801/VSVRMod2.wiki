@@ -62,7 +62,7 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 | (primary2DAxis) | Highlight option |
 | (trigger) | Selected highlighted option |
 * Confirm with "Basic choices" controls
-### Arousal promts
+### Arousal prompts
 | VR Controllers | Action |
 |----------------|--------|
 | (primary2DAxis) | Select plus or minus |
