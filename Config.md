@@ -12,6 +12,10 @@ Automatic Screen Swap - Automatically swap the game output to your monitor when 
 Setting type: Boolean (true or false)\
 Default value: true
 
+Visible Controllers - Places a particle effect and L/R indicatiors where your VR controllers are. Makes it easier to find them if you set them down.\
+Setting type: Boolean (true or false)\
+Default value: true
+
 ### Camera
 VR Camera Scale - Scale of the VR camera. A value of 0.5 would make the camera half size, making everything else appear twice as large.\
 Setting type: Float (Any number above 0)\
