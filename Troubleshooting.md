@@ -81,6 +81,7 @@ Common issues with solutions will be placed here.
 
 ### Doing a second session doesn't work properly
 * Restart the game after each session
+* This should be fixed past version 0.46R5-r1.6
 
 ### How do I uninstall the mod?
 * If you just want to play without VR, use the "Virtual Succubus NO VR" shortcut.
