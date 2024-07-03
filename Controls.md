@@ -25,6 +25,7 @@ Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for dev
 |----------------|--------|
 | Both (gripButton)s simultaneously | Recenter the camera |
 | Hold one (gripButton) and use a (primary2DAxis) | Move camera forwards or backwards |
+| Both (gripButton)s simultaneously for 1s | Recenter the camera and reset camera movement from the joystick |
 ### Basic choices
 | VR Controllers | Action |
 |----------------|--------|
