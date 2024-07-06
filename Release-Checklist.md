@@ -3,7 +3,8 @@
 - [ ] Update [Config](https://github.com/Feen801/VSVRMod2/wiki/Config) (if necessary)
 - [ ] Update [How to Install](https://github.com/Feen801/VSVRMod2/wiki/How-to-Install) (if necessary)
 ### Files:
-- [ ] Increment internal version
+- [ ] Increment internal version for debug overlay
+- [ ] Increment internal version for plugin info
 - [ ] Include latest asset files
 - [ ] Include latest .dll files
 - [ ] Upload to [VirusTotal](https://www.virustotal.com/gui/home/upload)
