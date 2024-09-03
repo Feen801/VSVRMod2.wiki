@@ -3,7 +3,7 @@ Common issues with solutions will be placed here.
 ### Stuttering/Delayed camera movement
 * Try restarting your PC.
 * Switch your OpenXR runtime to the one that best matches your headset. For Oculus/Meta, in the Meta app, go to Settings -> General -> OpenXR Runtime -> Set Meta Quest Link as the active OpenXR runtime.
-  * I recommended SteamVR in the setup guide, but this is because Oculus/Meta will not allow you to interact with the main menu without wearing your headset, even though it won't display in the headset. You can get around this by putting a finger over the sensor in the top of the headset.
+  * I recommended SteamVR in the setup guide, ~but this is because Oculus/Meta will not allow you to interact with the main menu without wearing your headset, even though it won't display in the headset~ in 1.6.2, the main menu will work properly, but toggling to the monitor in a session will not. You can get around this by putting a finger over the sensor in the top of the headset.
 
 ### VR doesn't start
 * The main menu does not output to VR, try starting a session.
