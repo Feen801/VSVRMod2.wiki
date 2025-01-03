@@ -25,7 +25,7 @@ Fix Camera Height - Makes the VR camera respect the actual distance from your he
 Setting type: Boolean (true or false)\
 Default value: false
 
-Fix Camera Rotation- Makes the VR camera respect the actual rotation of your head, instead of being scene dependent. Not recommended.\
+Fix Camera Rotation - Makes the VR camera respect the actual rotation of your head, instead of being scene dependent. Not recommended.\
 Setting type: Boolean (true or false)\
 Default value: false
 
@@ -34,7 +34,7 @@ UI Distance - How far away the UI appears from your face in meters.\
 Setting type: Float (Any number above 0)\
 Default value: 0.5
 
-Task Gradient - Enable or disable the semitransparent gradient behind the task text\
+Task Gradient - Enable or disable the semitransparent gradient behind the task text.\
 Setting type: Boolean (true or false)\
 Default value: true
 
@@ -55,7 +55,7 @@ Default value: 0000FFFF
 
 Use Greenscreen Background - If true, the session background will be set to the greenscreen color background.\
 **<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background. You should probably turn off particles too.**\
-If you enable this setting, you should probably also enable "Fix Camera Height" and "Fix Camera Angle" in this config.\
+If you enable this setting, you should probably also enable "Fix Camera Height," "Fix Camera Angle," and disable "Task Gradient" in this config.\
 Other apps, like [Virtual Desktop](https://www.vrdesktop.net/), can key out a greenscreen for passthrough.\
 I don't really recommend using background passthrough, as many poses will look very strange.\
 Setting type: Boolean (true or false)\
