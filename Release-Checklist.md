@@ -9,3 +9,4 @@
 - [ ] Upload to [VirusTotal](https://www.virustotal.com/gui/home/upload)
 - [ ] Merge [development](https://github.com/Feen801/VSVRMod2/tree/development) into [main](https://github.com/Feen801/VSVRMod2/tree/main)
 - [ ] Create and upload VSVR2.zip
+- [ ] Create and upload VSVRInstaller.exe
