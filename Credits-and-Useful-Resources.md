@@ -9,3 +9,5 @@ The Flat2VR community http://flat2vr.com also has lots of information about modd
 Nod/Headshake detection is from https://github.com/korinVR/VRGestureRecognizer
 
 Keyboard Shortcut Map Maker: https://archie-adams.github.io/keyboard-shortcut-map-maker/
+
+Button Prompt Icons: https://kenney.nl/assets/input-prompts
