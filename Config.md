@@ -30,6 +30,10 @@ Setting type: Boolean (true or false)\
 Default value: false
 
 ### UI
+Show Button Prompts - Show images beside various UI elements demonstrating how to interact with them using VR controllers.
+Setting type: Boolean (true or false)\
+Default value: true
+
 UI Distance - How far away the UI appears from your face in meters.\
 Setting type: Float (Any number above 0)\
 Default value: 0.5
