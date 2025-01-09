@@ -16,10 +16,6 @@
 ## Controllers
 Check https://docs.unity3d.com/2022.3/Documentation/Manual/xr_input.html for device specific VR controller mappings
 
-### Menu Menu
-| VR Controllers | Action |
-|----------------|--------|
-| (primaryButton) | Press "Summon [Succubus Name]" |
 ### Camera
 | VR Controllers | Action |
 |----------------|--------|
