@@ -30,7 +30,7 @@ Setting type: Boolean (true or false)\
 Default value: false
 
 ### UI
-Show Button Prompts - Show images beside various UI elements demonstrating how to interact with them using VR controllers.
+Show Button Prompts - Show images beside various UI elements demonstrating how to interact with them using VR controllers.\
 Setting type: Boolean (true or false)\
 Default value: true
 
