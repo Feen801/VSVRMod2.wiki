@@ -3,7 +3,7 @@ Common issues with solutions will be placed here.
 ### Stuttering/Delayed camera movement
 * Try restarting your PC.
 * Switch your OpenXR runtime to the one that best matches your headset. For Oculus/Meta, in the Meta app, go to Settings -> General -> OpenXR Runtime -> Set Meta Quest Link as the active OpenXR runtime.
-  * I recommended SteamVR in the setup guide, ~but this is because Oculus/Meta will not allow you to interact with the main menu without wearing your headset, even though it won't display in the headset~ in 1.6.2, the main menu will work properly, but toggling to the monitor in a session will not. You can get around this by putting a finger over the sensor in the top of the headset.
+  * I recommended SteamVR in the setup guide because using the Meta app will force freeze the game when the headset isn't being worn. Because of that, toggling the game to your monitor in a session will not work properly. You can get around this by putting a finger over the sensor in the top of the headset, and using the toggle key in shown on the controls page.
 
 ### VR doesn't start
 * The main menu does not output to VR, try starting a session.
@@ -78,10 +78,6 @@ Common issues with solutions will be placed here.
 
 ### I'm floating way above her
 * Press the "Reset/Center Camera" button
-
-### Doing a second session doesn't work properly
-* Restart the game after each session
-* This should be fixed past version 0.46R5-r1.6
 
 ### How do I uninstall the mod?
 * If you just want to play without VR, use the "Virtual Succubus NO VR" shortcut.
