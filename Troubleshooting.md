@@ -23,6 +23,7 @@ Common issues with solutions will be placed here.
       Virtual Succubus.exe<br/>
       winhttp.dll
     </details>
+* Ensure the monitor that is displaying the game is connected to the same GPU as the VR headset. Don't plug your monitor into your motherboard/iGPU and the headset into your dedicated card.
 
 ### There is a crash with an error message when I try to run the game
 * Make sure the mod is installed correctly. Most likely, you made a mistake when copying Virtual Succubus_Data.
