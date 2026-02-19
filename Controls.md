@@ -4,7 +4,7 @@
 * Slash Key to toggle VR. Useful to click things in the UI if you need to
   * On Oculus headsets, taking the headset off will automatically toggle the game to your monitor, and vice versa.
 ### Debug (Orange)
-* Period Key to check for controllers. Controllers are automatically detected in 0.43R3-r1, this will simply print them to the debug console
+* Period Key to check for controllers. Controllers are automatically detected in 0.43R3-r1 or later, this key will simply print them to the debug console
 * Quote Key to change controller debug level
 ![New-Set(1)](https://github.com/Feen801/VSVRMod2/assets/130795536/8f03c2df-ad92-459c-bfa2-dfa3ef0c7944)
 
