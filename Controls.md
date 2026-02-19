@@ -86,3 +86,14 @@ Tribute Slider Mode
 | VR Controllers | Action |
 |----------------|--------|
 | One (gripButton) quickly | Toggle UI Greenscreen |
+
+## Voice control
+Must be enabled in the [config](https://github.com/Feen801/VSVRMod2/wiki/Config) first.
+
+Also see https://github.com/Feen801/VSVRMod2/wiki/Voice-Control-Setup
+
+Works with:
+ * The two main buttons. Reading the text on the button will press it. Saying 'yes' or 'no' will also press the left and right buttons respectively
+ * Safewords. You can set a safeword in the config and say it at any time (Default: 'red light')
+ * Urges can be accepted or refused by saying 'give in' or 'refuse'
+ * Speak urges can be accepted by saying the given phrase
