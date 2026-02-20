@@ -3,6 +3,11 @@ It can be opened with any text editor.
 
 ## Current options
 
+### Gameplay
+
+Extra Urge Timeout - Addional time to accept or reject urges. If you find yourself struggling to say phrases on time with voice control, increasing this Setting type: Single (Any number above 0)\
+Default value: 0
+
 ### Controls
 
 Use Head Movement - Enable or disable the ability to press buttons by nodding or shaking your head.\
