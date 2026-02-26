@@ -12,68 +12,65 @@ Extra Urge Timeout - Addional time to accept or reject urges. If you find yourse
 
 ### Controls
 
-Use Head Movement - Enable or disable the ability to press buttons by nodding or shaking your head.\
-Setting type: Boolean (true or false)\
-Default value: true
+Use Head Movement - Enable or disable the ability to press buttons by nodding or shaking your head.
 
-Yes Threshold - How many vertical movements of your head trigger the left option. 2 means up then down (or vice versa).\
+Yes Threshold - How many vertical movements of your head trigger the left option. 2 means up then down (or vice versa).
 
-No Threshold - How many horizontal movements of your head trigger the right option. 3 is recommended since headshakes are more sensitive than nods.\
+No Threshold - How many horizontal movements of your head trigger the right option. 3 is recommended since headshakes are more sensitive than nods.
 
-Automatic Screen Swap - Automatically swap the game output to your monitor when your headset is removed. Only works on Oculus and WMR headsets.\
+Automatic Screen Swap - Automatically swap the game output to your monitor when your headset is removed. Only works on Oculus and WMR headsets.
 
-Visible Controllers - Places a particle effect and L/R indicatiors where your VR controllers are. Makes it easier to find them if you set them down.\
+Visible Controllers - Places a particle effect and L/R indicatiors where your VR controllers are. Makes it easier to find them if you set them down.
 
 ### Camera
 
-VR Camera Scale - Scale of the VR camera. A value of 0.5 would make the camera half size, making everything else appear twice as large.\
+VR Camera Scale - Scale of the VR camera. A value of 0.5 would make the camera half size, making everything else appear twice as large.
 
-Fix Camera Height - Makes the VR camera respect the actual distance from your head to the floor, instead of being scene dependent. Not recommended.\
+Fix Camera Height - Makes the VR camera respect the actual distance from your head to the floor, instead of being scene dependent. Not recommended.
 
-Fix Camera Rotation - Makes the VR camera respect the actual rotation of your head relative to the floor, instead of being scene dependent. Not recommended.\
+Fix Camera Rotation - Makes the VR camera respect the actual rotation of your head relative to the floor, instead of being scene dependent. Not recommended.
 
 ### UI
 
-Show Button Prompts - Show images beside various UI elements demonstrating how to interact with them using VR controllers.\
+Show Button Prompts - Show images beside various UI elements demonstrating how to interact with them using VR controllers.
 
-UI Distance - How far away the UI appears from your face in meters.\
-The relative size will not change, i.e. if you make it closer to you it will also become smaller such that it takes up the same FOV.\
+UI Distance - How far away the UI appears from your face in meters.
+The relative size will not change, i.e. if you make it closer to you it will also become smaller such that it takes up the same FOV.
 
-Task Gradient - Enable or disable the semitransparent gradient behind the task text. May not work in all circumstances.\
+Task Gradient - Enable or disable the semitransparent gradient behind the task text. May not work in all circumstances.
 
-UI Scale - Scale the overall size of the UI up or down.\
-Lowering this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.\
+UI Scale - Scale the overall size of the UI up or down.
+Lowering this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.
 
-UI Height Offset - Vertically moves the UI. 10 units corresponds to about 1 degree in VR.\
-Changing this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.\
+UI Height Offset - Vertically moves the UI. 10 units corresponds to about 1 degree in VR.
+Changing this could be helpful if some UI elements are difficult to see in your headset due to limited FOV.
 
-UI Position Smoothing - How slowly the UI snaps to the position you are looking. LOWER is snappier.\
+UI Position Smoothing - How slowly the UI snaps to the position you are looking. LOWER is snappier.
 
-UI Rotation Smoothing - How slowly the UI snaps to the rotation you are looking. HIGHER is snappier.\
+UI Rotation Smoothing - How slowly the UI snaps to the rotation you are looking. HIGHER is snappier.
 
 ### Greenscreen
 
-Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:00 B:FF A:FF for full opacity blue.\
+Greenscreen Color - Color of the greenscreen in RGBA format. Default is R:00 G:00 B:FF A:FF for full opacity blue.
 
 Use Greenscreen Background - If true, the session background will be set to the greenscreen color background.\
 **<u>IMPORTANT</u>: For this to have an effect, turn off the ingame environment in Options -> General -> Graphics Settings -> No Background.**\
 If you enable this setting, you should probably also enable "Fix Camera Height," "Fix Camera Angle," and disable "Task Gradient" in this config.\
 Other apps, like [[Virtual Desktop](https://www.vrdesktop.net/)](https://www.vrdesktop.net/), can key out a greenscreen for passthrough.\
-I don't really recommend using full passthrough, as many poses will look very strange.\
+I don't really recommend using full passthrough, as many poses will look very strange.
 
-UI Greenscreen - Enables a toggleable greenscreen that covers everything except the UI, making it possible to find things without removing your headset.\
+UI Greenscreen - Enables a toggleable greenscreen that covers everything except the UI, making it possible to find things without removing your headset.
 
 ### Speech Recognition
 
-Enable Speech Recognition - Enables local speech recognition with Vosk.\
-Setting type: Boolean (true or false)\
+Enable Speech Recognition - Enables local speech recognition with Vosk.
 
-Press Buttons With Voice - The words on the two main buttons can be said aloud to press them. Speech recognition must be enabled for this to do anything.\
+Press Buttons With Voice - The words on the two main buttons can be said aloud to press them. Speech recognition must be enabled for this to do anything.
 
-Speak Urges With Voice - Speak urges will automatically be accepted if the given phrase is said. Speech recognition must be enabled for this to do anything.\
+Speak Urges With Voice - Speak urges will automatically be accepted if the given phrase is said. Speech recognition must be enabled for this to do anything.
 
-Urge Give in/Resist With Voice - All urges can be accepted or declined by saying 'give in' or 'resist'. Speech recognition must be enabled for this to do anything.\
+Urge Give in/Resist With Voice - All urges can be accepted or declined by saying 'give in' or 'resist'. Speech recognition must be enabled for this to do anything.
 
-Yes and No - Saying 'yes' and 'no' will always press the left and right buttons, respectively. Speech recognition must be enabled for this to do anything.\
+Yes and No - Saying 'yes' and 'no' will always press the left and right buttons, respectively. Speech recognition must be enabled for this to do anything.
 
-Safeword - The phrase that will activate the safeword feature when said. Speech recognition must be enabled for this to do anything.\
+Safeword - The phrase that will activate the safeword feature when said. Speech recognition must be enabled for this to do anything.
