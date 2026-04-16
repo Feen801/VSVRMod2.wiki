@@ -74,3 +74,13 @@ Urge Give in/Resist With Voice - All urges can be accepted or declined by saying
 Yes and No - Saying 'yes' and 'no' will always press the left and right buttons, respectively. Speech recognition must be enabled for this to do anything.
 
 Safeword - The phrase that will activate the safeword feature when said. Speech recognition must be enabled for this to do anything.
+
+### Voice Volume
+
+Urge Volume Trigger Enabled - When enabled, a sudden increase in microphone volume can trigger the Give In button for animal noise and moaning urges. Requires Speech Recognoition to be enabled.
+
+Urge Volume Animal Threshold - How much above the baseline (0.0-1.0) the mic volume must spike to trigger the Give In button for animal noises.
+
+Urge Volume Moan Threshold - How much above the baseline (0.0-1.0) the mic volume must spike to trigger the Give In button for moaning.
+
+Urge Volume Cooldown - Seconds before the volume trigger can fire again after being activated.
